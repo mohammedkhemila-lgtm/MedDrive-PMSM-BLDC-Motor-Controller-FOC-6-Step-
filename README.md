@@ -10,8 +10,6 @@
 
 ## 📸 Hardware Overview
 
-> *(Upload high-resolution 3D renders or clear photos of your assembled PCB into an `images/` folder and update the paths below)*
-
 <p align="center">
   <img src="Images/PCB_Top.png" alt="MedDrive Top View" width="45%">
   <img src="Images/PCB_Bottom.png" alt="MedDrive Bottom View" width="45%">
@@ -39,9 +37,4 @@
 * **Author:** Mohamed Khemila
 * **Specialization:** Electronics, Automation & Embedded Systems
 * **Email:** [mohammed.khemila@gmail.com](mailto:mohammed.khemila@gmail.com)
-                                                         |
-[ MCU / Controller ] <--- [ Current Shunts & OpAmps ] <---+
-         |
-         +-------------> [ Gate Drivers ] -------------> [ MOSFET Gates ]
-		 
 		 
