@@ -12,7 +12,7 @@
 
 <p align="center">
   <img src="Images/PCB_Top.png" alt="MedDrive Top View" width="45%">
-  <img src="Images/pcb_3d.png" alt="MedDrive Bottom View" width="45%">
+  <img src="Images/PCB_Buttom.png" alt="MedDrive Bottom View" width="45%">
 </p>
 
 ---
