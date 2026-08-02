@@ -39,12 +39,6 @@
 * **Author:** Mohamed Khemila
 * **Specialization:** Electronics, Automation & Embedded Systems
 * **Email:** [mohammed.khemila@gmail.com](mailto:mohammed.khemila@gmail.com)
-
----
-
-## 📐 System Architecture
-
-[ DC Power Input ] ---> [ Bulk Capacitors ] ---> [ 3-Phase Inverter Bridge ] ---> [ PMSM Motor ]
                                                          |
 [ MCU / Controller ] <--- [ Current Shunts & OpAmps ] <---+
          |
