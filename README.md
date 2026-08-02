@@ -11,8 +11,8 @@
 ## 📸 Hardware Overview
 
 <p align="center">
-  <img src="Images/PCB_Top.png" alt="MedDrive Top View" width="45%">
-  <img src="Images/PCB_Bottom.png" alt="MedDrive Bottom View" width="45%">
+  <img src="Images/PCB_Real.png" alt="MedDrive Top View" width="45%">
+  <img src="Images/PCB_Top.png" alt="MedDrive Bottom View" width="45%">
 </p>
 
 ---
